@@ -2,8 +2,8 @@
 // parentOrigins allowlists pages that may frame this dashboard; only listed
 // kiosk shells get to receive postMessage requests from inside the frame.
 window.PI_DASHBOARD_NAVIGATION = window.PI_DASHBOARD_NAVIGATION || {
-  homelabUrl: "https://homelab-dashboard.lab/",
-  parentOrigins: ["https://homelab-dashboard.lab"],
+  homelabUrl: "https://homelab-dashboard.internal.quangsumi.dev/",
+  parentOrigins: ["https://homelab-dashboard.internal.quangsumi.dev"],
 };
 
 (() => {
